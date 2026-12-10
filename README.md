@@ -1,11 +1,14 @@
 ### Chaitanya Tripathi
 
-First-year CS + Entrepreneurship student at **Ashoka University**, building production-scale ML systems — college-admissions intelligence, food-safety data pipelines, and computational holography. Builder first, researcher when the problem demands it.
+Second-year CS + Entrepreneurship student at **Ashoka University**. I build systems that turn messy public data into results someone can check: motorsport telemetry, food-safety records, college admissions data and computational holography. Builder first, researcher when the problem demands it.
 
 **Currently**
-- 🎓 **[CollegeOS](https://github.com/ultramagnus23/CollegeOS)** — global college-discovery & admissions-intelligence platform: pgvector recommendation engine + a Node.js chancing service on PostgreSQL/Supabase. Pre-launch.
-- 🍱 **[FoodSafe India](https://github.com/ultramagnus23/FoodSafe)** — turning buried FSSAI/USFDA enforcement PDFs into a structured, confidence-scored contaminant database (OCR + NER → Postgres, Airflow).
-- 🔬 **[HoloForge](https://github.com/ultramagnus23/HoloForge)** — perception-driven computational holography. Writing up a comparative study of phase-retrieval trade-offs, targeting an arXiv preprint (cs.GR / eess.IV).
+- **[Apex_F1](https://github.com/ultramagnus23/Apex_F1)**: performance analysis from public Formula 1 timing and telemetry (FastF1, OpenF1). Lap alignment, deltas and corner analysis, with every claim tagged observed, hypothesis or unknown.
+- **[HoloForge](https://github.com/ultramagnus23/HoloForge)**: computational holography. Part 1 is a published preprint on Optica Open; Part 2, media-in-the-loop holography through a differentiable photopolymer recording model, is a manuscript in revision.
+- **[Holo-Agent](https://github.com/ultramagnus23/Holo-Agent)**: a self-hosted reasoning agent around the HoloForge Part 2 twin, so every number in an answer traces to a tool call. Now training its own small models and adding computer-vision tools.
+- **[FoodSafe India](https://github.com/ultramagnus23/FoodSafe)**: an open food-safety platform built on public records, comparing Indian limits with EU, Codex and US standards and estimating disease burden from contamination data. Live at [foodsafev2.vercel.app](https://foodsafev2.vercel.app).
+- **[CollegeOS](https://github.com/ultramagnus23/CollegeOS)**: college discovery and admissions intelligence for global applicants: ~8,200 institutions, a calibrated chancing model and a pgvector recommendation pipeline on PostgreSQL/Supabase.
+- **Internship Watchdog** (private, pre-pilot): a free internship platform for Ashoka students. Weekly shortlists, gap reports, tailored one-page CVs built only from a student's confirmed bullets, and outreach drafts the student approves before anything is sent.
 
 **Stack**
 
