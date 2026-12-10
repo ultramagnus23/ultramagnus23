@@ -7,8 +7,8 @@ Second-year CS + Entrepreneurship student at **Ashoka University**. I build syst
 - **[HoloForge](https://github.com/ultramagnus23/HoloForge)**: computational holography. Part 1 is a published preprint on Optica Open; Part 2, media-in-the-loop holography through a differentiable photopolymer recording model, is a manuscript in revision.
 - **[Holo-Agent](https://github.com/ultramagnus23/Holo-Agent)**: a self-hosted reasoning agent around the HoloForge Part 2 twin, so every number in an answer traces to a tool call. Now training its own small models and adding computer-vision tools.
 - **[FoodSafe India](https://github.com/ultramagnus23/FoodSafe)**: an open food-safety platform built on public records, comparing Indian limits with EU, Codex and US standards and estimating disease burden from contamination data. Live at [foodsafev2.vercel.app](https://foodsafev2.vercel.app).
-- **[CollegeOS](https://github.com/ultramagnus23/CollegeOS)**: college discovery and admissions intelligence for global applicants: ~8,200 institutions, a calibrated chancing model and a pgvector recommendation pipeline on PostgreSQL/Supabase.
-- **Internship Watchdog** (private, pre-pilot): a free internship platform for Ashoka students. Weekly shortlists, gap reports, tailored one-page CVs built only from a student's confirmed bullets, and outreach drafts the student approves before anything is sent.
+- **[CollegeOS](https://github.com/ultramagnus23/CollegeOS)**: college discovery and admissions intelligence for global applicants: ~8,200 institutions, a calibrated chancing model and a pgvector recommendation pipeline on PostgreSQL/Supabase.[College-OS](https://college-os.vercel.app/)
+- **Internship Watchdog** (private, pre-pilot): a free internship platform for Ashoka students. Weekly shortlists, gap reports, tailored one-page CVs built only from a student's confirmed bullets, and outreach drafts the student approves before anything is sent.[Watchdog](https://startup-watchdog.onrender.com)
 
 **Stack**
 
@@ -22,4 +22,4 @@ Second-year CS + Entrepreneurship student at **Ashoka University**. I build syst
 
 **Find me**
 
-[Portfolio](https://ctport2026.vercel.app) · [GitHub](https://github.com/ultramagnus23) · [LinkedIn](https://www.linkedin.com/in/chaitanya-tripathi-cs/)
+[Portfolio](https://chaitanyatripathi.vercel.app) · [GitHub](https://github.com/ultramagnus23) · [LinkedIn](https://www.linkedin.com/in/chaitanya-tripathi-cs/)
